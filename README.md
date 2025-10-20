@@ -1,4 +1,4 @@
-# 🫀 Cardiovascular Disease Prediction: ML Classifiers Comparison
+# 🫀 CVD-ML-Classifier-Benchmark: Cardiovascular Disease Prediction using Machine Learning
 
 <div align="center">
 
@@ -16,9 +16,28 @@
 
 ---
 
+## 📢 Important Note
+
+> **Disclaimer**: This project was originally developed in **October 2025** as part of my **Introduction to Data Analytics (IDA)** academic coursework. The work was done on a remote college server (SSH-based system) provided by my institution. As these were academic/research-oriented projects, I stored them on the remote server without pushing to GitHub at that time.
+>
+> Now, as I am actively applying for internships and professional opportunities, I am pushing all my significant projects to GitHub to showcase my work and skills. This explains the delay between project completion and the GitHub push date.
+>
+> — **Chidwipak Kuppani**
+
+---
+
+## 👤 Author
+
+**Chidwipak Kuppani**
+- 🎓 Academic Project: Introduction to Data Analytics (IDA)
+- 📅 Project Completed: October 2025
+- 🔗 GitHub: [@ChidwipakKuppani](https://github.com/ChidwipakKuppani)
+
+---
+
 ## 📋 Overview
 
-This project presents a **systematic comparison study** of machine learning classifiers for predicting cardiovascular disease (CVD). We evaluate **13 baseline models** against **12 boosting algorithm variants** to identify the most effective approaches for CVD risk assessment.
+This project presents a **systematic comparison study** of machine learning classifiers for predicting cardiovascular disease (CVD). I evaluate **13 baseline models** against **12 boosting algorithm variants** to identify the most effective approaches for CVD risk assessment.
 
 ### 🎯 Key Highlights
 
@@ -122,8 +141,8 @@ pip install -r requirements.txt
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/ml-classifiers-comparison-cvd.git
-cd ml-classifiers-comparison-cvd
+git clone https://github.com/ChidwipakKuppani/CVD-ML-Classifier-Benchmark.git
+cd CVD-ML-Classifier-Benchmark
 
 # Install dependencies
 pip install -r requirements.txt
@@ -152,8 +171,9 @@ python generate_boosting_plots.py
 ## 📁 Project Structure
 
 ```
-ml-classifiers-comparison-cvd/
+CVD-ML-Classifier-Benchmark/
 ├── 📄 README.md
+├── 📄 PROJECT_DOCUMENTATION.md    # Detailed end-to-end implementation guide
 ├── 📄 requirements.txt
 ├── 📊 cardio_train.csv              # Original dataset
 ├── 📊 all_models_results.csv        # Baseline results
@@ -278,6 +298,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - Dataset: [Cardiovascular Disease Dataset](https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset) on Kaggle
 - Inspired by clinical research on CVD risk prediction
+- Part of my academic curriculum at my institution
 
 ---
 
@@ -285,6 +306,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **⭐ Star this repo if you find it useful!**
 
-Made with ❤️ for the ML community
+Made with ❤️ by **Chidwipak Kuppani** | IDA Academic Project | October 2025
 
 </div>
