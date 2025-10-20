@@ -1,0 +1,1 @@
+{"SVM (RBF)": "done", "MLP (3-layer)": "done", "KNN (k=11)": "done", "Logistic Regression": "done", "Decision Tree": "done", "Random Forest": "done", "Naive Bayes": "done", "LDA": "done", "QDA": "done", "Ridge Classifier": "done", "SGD Classifier": "done", "Passive Aggressive": "done", "Gradient Boosting": "done"}
